@@ -1,0 +1,6 @@
+﻿  Leaver.cpp
+C:\Users\andre\source\repos\Leaver\Leaver.cpp(3,21): warning C4273: Leaver::leave: несовместимое связывание dll
+      C:\Users\andre\source\repos\Leaver\Leaver.h(15,17):
+      см. предыдущее определение "Leaver::leave"
+  
+  Leaver.vcxproj -> C:\Users\andre\source\repos\Leaver\x64\Debug\Leaver.dll
